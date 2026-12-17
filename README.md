@@ -1,4 +1,4 @@
-# 🐍 Python Programming Repository
+#  Python Programming Repository
 
 Welcome to my Python repository! 🚀
 
